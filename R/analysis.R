@@ -15,3 +15,5 @@ p <- ggplot(penguins, aes(x = species, y = body_mass_g)) +
 
 # save the plot
 ggsave("output/body_mass.png", p)
+
+git_status(repo = demo)
